@@ -309,15 +309,6 @@
   outline-offset: 3px;
 }
 
-.resume-nav-link svg {
-  width: 15px;
-  height: 15px;
-  flex: 0 0 15px;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.7;
-}
 
 .menu-toggle:hover,
 .menu-toggle:focus-visible {
