@@ -54,7 +54,7 @@ const places = [
 
 const navigationItems = [
   { label: 'SUMMARY', href: '#about' },
-  { label: 'WORK', href: '#work' },
+  { label: 'CONTRIBUTIONS', href: '#work' },
   { label: 'EXPERIENCE', href: '#capabilities' },
   { label: 'CONTACT', href: '#contact' },
 ]
@@ -384,10 +384,11 @@ function App() {
         >
           <div className="section-heading px-6 sm:px-10">
             <div>
-              <h2>Selected Work</h2>
+              <h2>Credited Contributions</h2>
             </div>
             <p className="section-description">
-              Selected video game credits for localization quality assurance (LQA) on English-to-Latin American Spanish translations.
+              A selection of video games I was credited for my contribution as Localization Quality Assurance (LQA)
+              for English → Latin American Spanish
             </p>
           </div>
           <div
