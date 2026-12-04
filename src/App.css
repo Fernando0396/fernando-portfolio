@@ -633,7 +633,7 @@
   min-height: 57px;
   border-top: 1px solid var(--line);
   color: #9d90b2;
-  font-size: 7px;
+  font-size: 10px;
   letter-spacing: 1.2px;
 }
 
@@ -1453,7 +1453,7 @@
     min-height: 64px;
     padding-top: 12px;
     padding-bottom: 12px;
-    font-size: 6px;
+    font-size: 8px;
     letter-spacing: 0.8px;
   }
 

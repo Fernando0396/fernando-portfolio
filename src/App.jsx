@@ -644,9 +644,9 @@ function App() {
           </div>
         </section>
 
-        <section id="credentials" className="portfolio-section credentials-section px-6 sm:px-10" aria-label="Education and credentials">
+        <section id="credentials" className="portfolio-section credentials-section px-6 sm:px-10" aria-label="Education and certifications">
           <div className="section-heading">
-            <h2>Education &amp; Credentials</h2>
+            <h2>Education and Certifications</h2>
           </div>
           <article className="mysql-spotlight-card">
             <div className="mysql-spotlight-heading">
