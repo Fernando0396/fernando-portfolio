@@ -666,7 +666,9 @@ function App() {
         </section>
 
         <section id="contact" className="portfolio-section contact-section scroll-reveal px-6 sm:px-10" aria-label="Contact information">
-          <h2>Let&apos;s Connect</h2>
+          <div className="section-heading">
+            <h2>Let&apos;s Connect</h2>
+          </div>
           <div className="contact-methods" aria-label="Contact information">
             <a className="contact-method" href="mailto:fernando30_96@hotmail.com">
               <svg className="contact-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
